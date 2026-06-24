@@ -17,7 +17,7 @@
   },
   "homepage": "https://github.com/MichaelHillcox/MiKeY#readme",
   "devDependencies": {
-    "@babel/core": "7.10.2",
+    "@babel/core": "7.29.6",
     "@babel/preset-env": "7.10.2",
     "gulp": "4.0.2",
     "gulp-autoprefixer": "7.0.1",
